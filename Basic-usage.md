@@ -17,4 +17,4 @@ _**6b.**_ When an update for TF2 is available, you'll have to update your server
 _**6c.**_ Hover over any object in this window to show a description explaining what they are for.<br>
 ![image](https://github.com/user-attachments/assets/3b28c606-fe04-43d8-ace7-7033e80938a6)<br>
 And that concludes this guide explaining the most basic use of this app.<br>
-You can go check out the [configs guide]() to learn what the Configs tab (on the right side) has in offer.
+You can go check out the [configs guide](https://github.com/metootem/TF2-Dedicated-Server-Manager/wiki/How-to-manage-configs) to learn what the Configs tab (on the right side) has in offer.
